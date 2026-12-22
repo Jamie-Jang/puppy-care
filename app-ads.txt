@@ -1,0 +1,2 @@
+# 애드몹(AdMob) app-ads.txt — 펫루아 퍼블리셔 ID
+google.com, pub-8352498341396252, DIRECT, f08c47fec0942fa0
